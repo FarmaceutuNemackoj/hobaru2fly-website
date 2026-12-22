@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hobaru2fly – one hamster, one dandelion, one tap</title>
+  <meta name="description" content="Tap to float, stuff your cheeks and dodge the branches. A free one-tap arcade game with Hobaru the hamster. Coming soon for iPhone and Android.">
+  <!-- ENTWURF: Zeile „noindex“ zum Store-Start entfernen -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#7dbb3c">
+  <link rel="canonical" href="https://hobaru2fly.com/">
+  <meta property="og:title" content="Hobaru2fly – one hamster, one dandelion, one tap">
+  <meta property="og:description" content="Tap to float, stuff your cheeks and dodge the branches. How far can you fly?">
+  <meta property="og:image" content="https://hobaru2fly.com/assets/og.jpg">
+  <meta property="og:url" content="https://hobaru2fly.com/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap hero-in">
+      <img class="logo" src="assets/logo.webp" alt="Hobaru2fly" width="900" height="900">
+      <div class="hero-text">
+        <h1>One hamster.<br>One dandelion.<br>One tap.</h1>
+        <p class="lead">Tap and Hobaru floats up. Let go and he sinks. In between: branches, snacks and one very hot chili.</p>
+        <!-- Zum Store-Start diesen Absatz durch die beiden Store-Knöpfe ersetzen (Apple-ID 6850836970, Google ch.hobaru.fly) -->
+        <p class="soon">Coming soon for iPhone and Android</p>
+        <p class="small">Free to play. Works offline. No account.</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="feed" aria-labelledby="feed">
+      <div class="wrap feed-in">
+        <div>
+          <h2 id="feed">Go on, feed him</h2>
+          <p>Every snack scores points. It also makes Hobaru heavier, so the next branch gets a little harder to clear.</p>
+          <button id="feedBtn" type="button">Give Hobaru a snack</button>
+          <p id="feedMsg" class="msg" role="status">Cheeks: 0 of 8</p>
+        </div>
+        <div class="stage" aria-hidden="true">
+          <img class="dandelion" src="assets/dandelion.svg" alt="" width="270" height="410">
+          <img id="feedImg" src="assets/hobaru-1.webp" alt="" width="185" height="263">
+          <div id="snack"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="worlds">
+      <h2 id="worlds">Six worlds, seven branches each</h2>
+      <p class="sub">Make it through the desert and you land back in the meadow. Only faster.</p>
+      <ul class="worlds" tabindex="0" aria-label="Pictures of the six worlds">
+        <li><img src="assets/world-1.webp" alt="Hobaru floats through the green meadow" width="459" height="800"><b>Meadow</b><span>A gentle start</span></li>
+        <li><img src="assets/world-2.webp" alt="Hobaru with full cheeks in the forest" width="459" height="800"><b>Forest</b><span>Thick and green</span></li>
+        <li><img src="assets/world-3.webp" alt="Hobaru inside a ring of fire in autumn" width="459" height="800"><b>Autumn</b><span>Falling leaves</span></li>
+        <li><img src="assets/world-4.webp" alt="Hobaru flies under the moon" width="459" height="800" loading="lazy"><b>Night</b><span>The branches start to move</span></li>
+        <li><img src="assets/world-5.webp" alt="Hobaru between snowy fir trees" width="459" height="800" loading="lazy"><b>Winter</b><span>Snow and fir trees</span></li>
+        <li><img src="assets/world-6.webp" alt="Hobaru in the desert wind next to a cactus" width="459" height="800" loading="lazy"><b>Desert</b><span>Cacti and gusts of wind</span></li>
+      </ul>
+    </section>
+
+    <section class="rules" aria-labelledby="rules">
+      <div class="wrap">
+        <h2 id="rules">What a hamster should know</h2>
+        <dl>
+          <div><dt>Full cheeks pay off</dt><dd>Eight snacks fill them up: 15 extra points. Three of the same kind in a row are worth another 10.</dd></div>
+          <div><dt>Too heavy? Poop.</dt><dd>What goes in must come out. Afterwards Hobaru is lighter again. Yes, really.</dd></div>
+          <div><dt>Hands off the chili</dt><dd>It throws Hobaru forward in a ring of fire that burns the food in his cheeks, the leaves and even melts the snow.</dd></div>
+          <div><dt>One second chance</dt><dd>Hit a branch? Once per round you can keep flying for 20 percent of your points.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="wrap faq" aria-labelledby="faq">
+      <h2 id="faq">Questions and answers</h2>
+      <details><summary>When can I play it?</summary><p>Hobaru2fly is being tested right now. As soon as it is out, you will find the links to the App Store and Google Play here.</p></details>
+      <details><summary>What will it cost?</summary><p>The game is free. Now and then you will see a short ad for our hamster card game Hobaru2go. A single purchase removes the ads for good. There is no subscription.</p></details>
+      <details><summary>Do I need internet or an account?</summary><p>No. The game works offline, and your scores stay on your device.</p></details>
+      <details><summary>Can real hamsters eat all of this?</summary><p>No! Hobaru is a cartoon hamster. Real hamsters must not have chili, sweets, salty food or citrus fruit. If in doubt, ask your vet.</p></details>
+      <details><summary>How can I give feedback?</summary><p>Write to us: <a href="mailto:info@hobaru2go.com">info@hobaru2go.com</a></p></details>
+    </section>
+
+    <section class="wrap" aria-labelledby="more">
+      <a class="more" href="https://hobaru2go.com/">
+        <img src="assets/hobaru2go.webp" alt="" width="240" height="240" loading="lazy">
+        <span><b id="more">Until then: Hobaru2go</b>The cheeky hamster card game for 1 to 5 players on one phone. Out now for iPhone and Android.</span>
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <nav aria-label="Footer"><a href="https://farmaceutunemackoj.de/impressum/">Imprint</a> <a href="privacy/">Privacy</a> <a href="mailto:info@hobaru2go.com">Contact</a> <a href="https://hobaru2go.com/">hobaru2go.com</a> <a href="https://hobaru.ch/">hobaru.ch</a></nav>
+      <p>© 2026 Nikola Bošković</p>
+    </div>
+  </footer>
+  <script src="assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+:root { --grass: #7dbb3c; --leaf: #2f6b1c; --ink: #26331f; --cream: #fffaf0; --sun: #ffb347; --bark: #4a2a05; --sky: #dff1fb; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--cream); color: var(--ink); font: 18px/1.6 ui-rounded, "SF Pro Rounded", "Segoe UI", system-ui, sans-serif; }
+img { max-width: 100%; height: auto; display: block; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+section { padding: 72px 0; }
+section.wrap { padding: 72px 20px; }
+h1, h2 { line-height: 1.08; font-weight: 900; letter-spacing: -.02em; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(40px, 6vw, 68px); }
+h2 { font-size: clamp(30px, 4vw, 44px); }
+a { color: var(--leaf); }
+:focus-visible { outline: 3px solid var(--bark); outline-offset: 3px; border-radius: 6px; }
+
+.hero { background: radial-gradient(circle at 27% 50%, #a9d653 0, var(--grass) 55%); overflow: hidden; }
+.hero-in { display: grid; grid-template-columns: 1.05fr 1fr; gap: 24px; align-items: center; padding-top: 24px; padding-bottom: 24px; }
+.logo { width: 100%; -webkit-mask: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent), linear-gradient(transparent, #000 7%, #000 93%, transparent); -webkit-mask-composite: source-in; mask: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent) intersect, linear-gradient(transparent, #000 7%, #000 93%, transparent); }
+.hero h1, .hero p { color: #16290c; }
+.lead { font-size: 21px; margin: 20px 0 24px; max-width: 30em; }
+.soon { display: inline-block; margin: 0; padding: 12px 20px; background: var(--cream); border-radius: 14px; font-weight: 800; }
+.small { margin: 14px 0 0; }
+
+.feed { background: var(--sky); }
+.feed-in { display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; align-items: center; }
+.feed p { max-width: 32em; }
+button { font: inherit; font-weight: 800; color: var(--bark); background: var(--sun); border: 0; border-radius: 14px; padding: 14px 22px; cursor: pointer; box-shadow: 0 4px 0 #b86f12; touch-action: manipulation; }
+button:active { transform: translateY(3px); box-shadow: 0 1px 0 #b86f12; }
+.msg { font-weight: 700; font-variant-numeric: tabular-nums; min-height: 1.6em; }
+.stage { position: relative; justify-self: center; width: 270px; height: 410px; }
+#feedImg { position: absolute; left: 0; bottom: 0; width: 200px; }
+.dandelion { position: absolute; left: 0; bottom: 0; width: 270px; height: 410px; }
+#snack { position: absolute; left: 100px; top: 240px; font-size: 40px; line-height: 1; opacity: 0; pointer-events: none; }
+
+.sub { margin: 12px 0 28px; }
+.worlds { list-style: none; margin: 0 -20px; padding: 4px 20px 16px; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(140px, 1fr); gap: 16px; overflow-x: auto; scroll-snap-type: x proximity; }
+.worlds li { scroll-snap-align: center; }
+.worlds img { border-radius: 20px; width: 100%; margin-bottom: 12px; }
+.worlds b, .worlds span { display: block; line-height: 1.35; }
+
+.rules { background: #20391a; color: #eef6e4; }
+.rules dl { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 48px; margin: 36px 0 0; }
+.rules dt { font-size: 23px; font-weight: 800; color: #ffd27a; }
+.rules dd { margin: 6px 0 0; }
+
+.faq h2 { margin-bottom: 20px; }
+details { border-bottom: 2px solid #e4dcc6; }
+summary { cursor: pointer; font-weight: 700; padding: 16px 0; }
+details p { margin: 0 0 18px; max-width: 42em; }
+
+.more { display: flex; gap: 24px; align-items: center; background: #f3ead3; color: var(--ink); text-decoration: none; border-radius: 24px; padding: 20px 28px; }
+.more:hover b { text-decoration: underline; }
+.more img { width: 130px; flex: none; }
+.more b { display: block; font-size: 24px; line-height: 1.25; margin-bottom: 4px; }
+section:has(> .more) { padding-top: 0; }
+
+footer { background: #20391a; color: #d5e4c8; padding: 28px 0; font-size: 16px; }
+footer nav { display: flex; flex-wrap: wrap; gap: 4px 22px; }
+footer a { color: #fff; padding: 6px 0; }
+footer p { margin: 10px 0 0; }
+
+@media (max-width: 760px) {
+  section { padding: 52px 0; } section.wrap { padding: 52px 20px; }
+  .hero-in, .feed-in { grid-template-columns: 1fr; }
+  .hero-in { padding-top: 0; padding-bottom: 40px; gap: 4px; }
+  .logo { max-width: 420px; margin: 0 auto; }
+  .rules dl { grid-template-columns: 1fr; gap: 24px; }
+  .worlds { grid-auto-columns: 58vw; }
+  .more { padding: 18px; gap: 16px; } .more img { width: 92px; }
+}
